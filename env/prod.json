@@ -1,0 +1,6 @@
+{
+  "ENV_NAME": "production",
+  "CATALOGUE_HOST": "restcountries.com",
+  "COLLECTION_HOST": "YOUR_MOCKAPI_HOST",
+  "COLLECTION_PATH": "/api/v1/YOUR_PROJECT_ID/trips"
+}
